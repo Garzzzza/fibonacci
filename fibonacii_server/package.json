@@ -1,0 +1,21 @@
+{
+  "name": "fibonacci_server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "*",
+    "dotenv": "*",
+    "express": "*",
+    "mongodb": "*",
+    "mongoose": "*",
+    "nedb": "*",
+    "nodemon": "*"
+  }
+}
